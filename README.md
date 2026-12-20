@@ -3,12 +3,10 @@ End-to-end AI visual defect detection (MobileNetV2) &amp; bilingual yield dashbo
 # 🏭 Smart AOI Defect Detection & Bilingual Yield Dashboard
 ### 智慧光學瑕疵檢測與雙語良率決策戰情室
 
-![Python](https://shields.io)
-![TensorFlow](https://shields.io)
-![Google Apps Script](https://shields.io)
-![Chart.js](https://shields.io)
+**Tech Stack:** `Python (Pandas)` • `TensorFlow (MobileNetV2)` • `Google Apps Script` • `Chart.js` • `HTML5 / CSS3`
 
-> **🔗 Live Interactive Dashboard (線上互動戰情室展示):** [Click Here to View Live Web App]([請貼上你的AppsScript部署網址](https://script.google.com/macros/s/AKfycbzfv_C18jGRh7r1KPNPRX1q4sipy3BnAdlikSK2ak1uBl0DjTirHCL9Yz0UZ7Kiog/exec))  
+
+> **🔗 Live Interactive Dashboard (線上互動戰情室展示):** [Click Here to View Live Web App](https://script.google.com/macros/s/AKfycbzfv_C18jGRh7r1KPNPRX1q4sipy3BnAdlikSK2ak1uBl0DjTirHCL9Yz0UZ7Kiog/exec)  
 > *(Note: Deployed via Google Apps Script. Supports real-time Machine ID & Shift filtering.)*
 
 ![Dashboard Preview](dashboard.png)
