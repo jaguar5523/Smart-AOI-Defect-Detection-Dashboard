@@ -67,7 +67,7 @@ Based on the integrated dataset of **200 inspection records** (`100 OK` / `100 D
 ## 📂 5. Repository Files | 專案檔案說明
 
 * `Step2_AI_Defect_Detection.ipynb`: MobileNetV2 model training & batch inference script (Google Colab).
-* `Step3_Fix_and_Merge.ipynb`: Production log generation, Pandas data cleaning, Overkill/Escape KPI calculation & Excel export.
+* `Step3_Data_Integration_and_KPI.ipynb`: Production log generation, Pandas data cleaning, Overkill/Escape KPI calculation & Excel export.
 * `production_log.csv` & `ai_inspection_results.csv`: Input datasets (200 records).
 * `Code.gs` & `Index.html`: Google Apps Script backend API and responsive frontend web dashboard.
 * `dashboard_preview.png`: Full preview of the deployed bilingual web dashboard.
